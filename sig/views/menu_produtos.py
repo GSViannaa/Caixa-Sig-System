@@ -1,0 +1,10 @@
+def exibir_menu_produtos():
+    print("\n===== MÓDULO PRODUTOS =====")
+    print("[1] Listar todos os produtos")
+    print("[2] Cadastrar novo produto")
+    print("[3] Atualizar produto existente")
+    print("[4] Remover produto")
+    print("[5] Procurar produto específico")
+    print("[6] Consultas analíticas de produtos")
+    print("[0] Voltar ao menu principal")
+    return input("Escolha uma opção: ").strip()
